@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Time Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>World Time Converter</h1>
+    <p>Convert time between world time zones in seconds.</p>
+
+    <div class="card">
+      <div class="row">
+        <label for="sourceZone">Source time zone</label>
+        <select id="sourceZone"></select>
+      </div>
+
+      <div class="row">
+        <label for="targetZone">Target time zone</label>
+        <select id="targetZone"></select>
+      </div>
+
+      <div class="row">
+        <label for="timeInput">Time</label>
+        <input id="timeInput" type="time" value="12:00" />
+      </div>
+
+      <button id="convertButton">Convert</button>
+
+      <div id="result" class="result">
+        <p>Select zones and press convert.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Global tool for remote work, travel planning, and international communication.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
